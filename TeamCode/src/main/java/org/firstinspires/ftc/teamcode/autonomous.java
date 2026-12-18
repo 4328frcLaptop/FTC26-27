@@ -12,6 +12,9 @@ import org.firstinspires.ftc.teamcode.subsystems.intake;
 import org.firstinspires.ftc.teamcode.subsystems.launcher;
 
 // AUTO BABYYYYYYY
+
+//  soon to be deprecated, we WILL replace with uh pedro
+
 @Autonomous(name = "autonomous", group = "StarterBot")
 public class autonomous extends LinearOpMode {
 

@@ -21,9 +21,6 @@ public class Tuning {
         return new Tests(hardwareMap -> new Mecanum(hardwareMap, Constants.drivetrainConfig), null, null);
     }
 
-    @Tuner
-    public static Procedure twoWheelTuner() {
-        return new TwoWheelTuner();
-    }
+    // currently have no localizer, WE NEED TO BUY ONE IM SICK AND TIRED OF HARD CODING
 
 }

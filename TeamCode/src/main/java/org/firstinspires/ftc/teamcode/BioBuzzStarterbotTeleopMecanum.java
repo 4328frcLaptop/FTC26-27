@@ -37,7 +37,8 @@ import org.firstinspires.ftc.teamcode.subsystems.launcher;
  * priorities: outtake beats intake and launcher; launcher beats intake for the index
  */
 @TeleOp(name = "Mec BioBuzz StarterBot Teleop", group = "StarterBot")
-public class BioBuzzStarterbotTeleopMecanum extends OpMode {
+public class
+BioBuzzStarterbotTeleopMecanum extends OpMode {
 
     private aprilTagWebcam findTag;
     private final drivetrain drivetrain = new drivetrain();
